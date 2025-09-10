@@ -1,0 +1,173 @@
+/* Estilo geral */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  color: #000000;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.titulo {
+  text-align: flex-start;
+  margin-left: 35px;
+}
+
+/* Gradiente do título */
+.sobre h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #004aad, #00a8ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* Texto da seção sobre */
+.texto {
+  font-size: 22px;
+  font-weight: 100;
+  max-width: 700px;
+  margin: 0 15px;
+  padding-left: 10px;
+  text-align: left;
+  letter-spacing: 0.05em;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(to right, #004aad, #00a8ff);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Faixa */
+.faixa {
+  background-color: #0c0077;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  color: white;
+  flex-wrap: wrap;
+  gap: 10px;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Links da faixa como botões */
+.faixa nav ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.faixa nav a {
+  text-decoration: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.faixa nav a:hover {
+  background-color: #090057;
+  transform: translateY(-2px);
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Destaques */
+.destaques {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Rodapé */
+footer {
+  background-color: #022149;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .texto {
+    font-size: 20px;
+    margin: 0 auto 15px auto;
+    padding-left: 10px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+/* Botão modo escuro */
+button#toggleTheme {
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  background-color: #00a8ff;
+  color: #004aad;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Modo escuro */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+body.dark-mode button#toggleTheme {
+  background-color: #00a8ff;
+  color: white;
+}
+
